@@ -1,0 +1,3 @@
+# Global markdownlint-cli2 rules used by nvim (see lua/plugins/markdownlint.lua)
+config:
+  MD013: false # line length

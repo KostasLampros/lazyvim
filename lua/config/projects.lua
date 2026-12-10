@@ -13,6 +13,7 @@ M.project_dirs = {
   "~/.config/zsh/",
   "~/.config/nvim/",
   "~/.config/kmonad/",
+  "~/.config/kanata/",
 }
 
 --- Absolute paths of all projects
